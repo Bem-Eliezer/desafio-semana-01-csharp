@@ -1,0 +1,15 @@
+C:\codes\Desafio_Primeiro_Portifolio_Programação\Exercico5_PrimeiraFuncao\bin\Debug\net10.0\Exercico5_PrimeiraFuncao.exe
+C:\codes\Desafio_Primeiro_Portifolio_Programação\Exercico5_PrimeiraFuncao\bin\Debug\net10.0\Exercico5_PrimeiraFuncao.deps.json
+C:\codes\Desafio_Primeiro_Portifolio_Programação\Exercico5_PrimeiraFuncao\bin\Debug\net10.0\Exercico5_PrimeiraFuncao.runtimeconfig.json
+C:\codes\Desafio_Primeiro_Portifolio_Programação\Exercico5_PrimeiraFuncao\bin\Debug\net10.0\Exercico5_PrimeiraFuncao.dll
+C:\codes\Desafio_Primeiro_Portifolio_Programação\Exercico5_PrimeiraFuncao\bin\Debug\net10.0\Exercico5_PrimeiraFuncao.pdb
+C:\codes\Desafio_Primeiro_Portifolio_Programação\Exercico5_PrimeiraFuncao\obj\Debug\net10.0\Exercico5_PrimeiraFuncao.GeneratedMSBuildEditorConfig.editorconfig
+C:\codes\Desafio_Primeiro_Portifolio_Programação\Exercico5_PrimeiraFuncao\obj\Debug\net10.0\Exercico5_PrimeiraFuncao.AssemblyInfoInputs.cache
+C:\codes\Desafio_Primeiro_Portifolio_Programação\Exercico5_PrimeiraFuncao\obj\Debug\net10.0\Exercico5_PrimeiraFuncao.AssemblyInfo.cs
+C:\codes\Desafio_Primeiro_Portifolio_Programação\Exercico5_PrimeiraFuncao\obj\Debug\net10.0\Exercico5_PrimeiraFuncao.csproj.CoreCompileInputs.cache
+C:\codes\Desafio_Primeiro_Portifolio_Programação\Exercico5_PrimeiraFuncao\obj\Debug\net10.0\Exercico5_PrimeiraFuncao.sourcelink.json
+C:\codes\Desafio_Primeiro_Portifolio_Programação\Exercico5_PrimeiraFuncao\obj\Debug\net10.0\Exercico5_PrimeiraFuncao.dll
+C:\codes\Desafio_Primeiro_Portifolio_Programação\Exercico5_PrimeiraFuncao\obj\Debug\net10.0\refint\Exercico5_PrimeiraFuncao.dll
+C:\codes\Desafio_Primeiro_Portifolio_Programação\Exercico5_PrimeiraFuncao\obj\Debug\net10.0\Exercico5_PrimeiraFuncao.pdb
+C:\codes\Desafio_Primeiro_Portifolio_Programação\Exercico5_PrimeiraFuncao\obj\Debug\net10.0\Exercico5_PrimeiraFuncao.genruntimeconfig.cache
+C:\codes\Desafio_Primeiro_Portifolio_Programação\Exercico5_PrimeiraFuncao\obj\Debug\net10.0\ref\Exercico5_PrimeiraFuncao.dll

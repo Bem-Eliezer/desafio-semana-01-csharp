@@ -1,0 +1,15 @@
+C:\codes\Desafio_Primeiro_Portifolio_Programação\Exercicio3_Calculadora\bin\Debug\net10.0\Exercicio3_Calculadora.exe
+C:\codes\Desafio_Primeiro_Portifolio_Programação\Exercicio3_Calculadora\bin\Debug\net10.0\Exercicio3_Calculadora.deps.json
+C:\codes\Desafio_Primeiro_Portifolio_Programação\Exercicio3_Calculadora\bin\Debug\net10.0\Exercicio3_Calculadora.runtimeconfig.json
+C:\codes\Desafio_Primeiro_Portifolio_Programação\Exercicio3_Calculadora\bin\Debug\net10.0\Exercicio3_Calculadora.dll
+C:\codes\Desafio_Primeiro_Portifolio_Programação\Exercicio3_Calculadora\bin\Debug\net10.0\Exercicio3_Calculadora.pdb
+C:\codes\Desafio_Primeiro_Portifolio_Programação\Exercicio3_Calculadora\obj\Debug\net10.0\Exercicio3_Calculadora.GeneratedMSBuildEditorConfig.editorconfig
+C:\codes\Desafio_Primeiro_Portifolio_Programação\Exercicio3_Calculadora\obj\Debug\net10.0\Exercicio3_Calculadora.AssemblyInfoInputs.cache
+C:\codes\Desafio_Primeiro_Portifolio_Programação\Exercicio3_Calculadora\obj\Debug\net10.0\Exercicio3_Calculadora.AssemblyInfo.cs
+C:\codes\Desafio_Primeiro_Portifolio_Programação\Exercicio3_Calculadora\obj\Debug\net10.0\Exercicio3_Calculadora.csproj.CoreCompileInputs.cache
+C:\codes\Desafio_Primeiro_Portifolio_Programação\Exercicio3_Calculadora\obj\Debug\net10.0\Exercicio3_Calculadora.sourcelink.json
+C:\codes\Desafio_Primeiro_Portifolio_Programação\Exercicio3_Calculadora\obj\Debug\net10.0\Exercicio3_Calculadora.dll
+C:\codes\Desafio_Primeiro_Portifolio_Programação\Exercicio3_Calculadora\obj\Debug\net10.0\refint\Exercicio3_Calculadora.dll
+C:\codes\Desafio_Primeiro_Portifolio_Programação\Exercicio3_Calculadora\obj\Debug\net10.0\Exercicio3_Calculadora.pdb
+C:\codes\Desafio_Primeiro_Portifolio_Programação\Exercicio3_Calculadora\obj\Debug\net10.0\Exercicio3_Calculadora.genruntimeconfig.cache
+C:\codes\Desafio_Primeiro_Portifolio_Programação\Exercicio3_Calculadora\obj\Debug\net10.0\ref\Exercicio3_Calculadora.dll

@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Exercicio1_ApresentacaoPessoal/Exercicio1_ApresentacaoPessoal.csproj" />
+  <Project Path="Exercicio2_CadastroDeProduto/Exercicio2_CadastroDeProduto.csproj" />
+  <Project Path="Exercicio3_Calculadora/Exercicio3_Calculadora.csproj" Id="c92a1d3a-73fc-48a3-b647-965c733121d5" />
+  <Project Path="Exercicio4_VerificadorDeIdade/Exercicio4_VerificadorDeIdade.csproj" Id="af1778b7-3805-4c80-8879-01c3d2c44444" />
+  <Project Path="Exercico5_PrimeiraFuncao/Exercico5_PrimeiraFuncao.csproj" Id="6c96bc7c-991d-4be0-9136-7c47ccae6f83" />
+  <Project Path="ProjetoBonus_CalculadoraMedia/ProjetoBonus_CalculadoraMedia.csproj" Id="fde6855e-5bbd-49f3-9a01-6e261563a895" />
+</Solution>
